@@ -1,0 +1,47 @@
+[Version]
+Signature="$Windows NT$"
+Provider="MeowBall Cursor"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[SourceDisksNames]
+1 = "MeowBall Tuxedo Cursor Pack",,,""
+
+[SourceDisksFiles]
+MeowBall_Normal.ani  = 1
+MeowBall_Link.ani    = 1
+MeowBall_Working.ani = 1
+MeowBall_Help.ani    = 1
+MeowBall_Text.cur    = 1
+
+[Scheme.Cur]
+MeowBall_Normal.ani
+MeowBall_Link.ani
+MeowBall_Working.ani
+MeowBall_Help.ani
+MeowBall_Text.cur
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",0x00020000,"%10%\%CUR_DIR%\%normal%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%working%,%10%\%CUR_DIR%\%working%,,%10%\%CUR_DIR%\%text%,,,,,,,,,%10%\%CUR_DIR%\%link%"
+HKCU,"Control Panel\Cursors",,0x00000000,"%SCHEME_NAME%"
+HKCU,"Control Panel\Cursors","Scheme Source",0x00010001,1
+HKCU,"Control Panel\Cursors","Arrow",0x00020000,"%10%\%CUR_DIR%\%normal%"
+HKCU,"Control Panel\Cursors","Help",0x00020000,"%10%\%CUR_DIR%\%help%"
+HKCU,"Control Panel\Cursors","AppStarting",0x00020000,"%10%\%CUR_DIR%\%working%"
+HKCU,"Control Panel\Cursors","Wait",0x00020000,"%10%\%CUR_DIR%\%working%"
+HKCU,"Control Panel\Cursors","IBeam",0x00020000,"%10%\%CUR_DIR%\%text%"
+HKCU,"Control Panel\Cursors","Hand",0x00020000,"%10%\%CUR_DIR%\%link%"
+
+[Strings]
+CUR_DIR     = "Cursors\MeowBall Tuxedo"
+SCHEME_NAME = "MeowBall Tuxedo"
+normal      = "MeowBall_Normal.ani"
+help        = "MeowBall_Help.ani"
+working     = "MeowBall_Working.ani"
+text        = "MeowBall_Text.cur"
+link        = "MeowBall_Link.ani"
